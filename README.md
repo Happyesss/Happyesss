@@ -61,7 +61,7 @@ const shashank = {
 -  Automated pull requests from planned work
 -  Open source project management
 
-### <a href="https://resumy.tech"><img src="./images/resumy.png" alt="Resumy" height="22" /></a> [Resumy](https://resumy.tech) - AI Resume Builder
+### <a href="https://resumesketch.com"><img src="./images/resumy.png" alt="Resumesketch" height="22" /></a> [Resume Sketch](https://resumesketch.com) - AI Resume Builder
 > Empowering 1000+ users with AI-driven ATS-optimized resumes
 -  LLM-powered resume generation & tailoring
 -  Dynamic cover letters & cold emails
